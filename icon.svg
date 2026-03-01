@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E2318"/>
+      <stop offset="100%" stop-color="#1A1510"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#5C7A52"/>
+      <stop offset="100%" stop-color="#7FA373"/>
+    </linearGradient>
+    <linearGradient id="leaf1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7FA373"/>
+      <stop offset="100%" stop-color="#A8C4A0"/>
+    </linearGradient>
+    <linearGradient id="leaf2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C7A52"/>
+      <stop offset="100%" stop-color="#7FA373"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.4" r="0.5">
+      <stop offset="0%" stop-color="#C4A882" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#C4A882" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4A882"/>
+      <stop offset="100%" stop-color="#A8894A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- Subtle glow behind plant -->
+  <circle cx="256" cy="240" r="180" fill="url(#glow)"/>
+
+  <!-- Stem -->
+  <path d="M256 380 Q256 280 256 200" stroke="url(#stem)" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Left leaf -->
+  <path d="M256 280 Q220 240 200 200 Q210 190 240 200 Q256 220 256 280Z" fill="url(#leaf1)" opacity="0.9"/>
+
+  <!-- Right leaf -->
+  <path d="M256 250 Q290 210 310 170 Q300 160 270 170 Q256 190 256 250Z" fill="url(#leaf2)" opacity="0.9"/>
+
+  <!-- Small left sprout -->
+  <path d="M256 320 Q236 300 225 275 Q232 270 245 280 Q256 295 256 320Z" fill="url(#leaf2)" opacity="0.7"/>
+
+  <!-- Top bloom - coin/circle -->
+  <circle cx="256" cy="185" r="36" fill="url(#coin)" opacity="0.9"/>
+  <circle cx="256" cy="185" r="28" fill="none" stroke="#2E2318" stroke-width="2" opacity="0.3"/>
+
+  <!-- Euro symbol on coin -->
+  <text x="256" y="197" text-anchor="middle" font-family="serif" font-size="36" font-weight="600" fill="#2E2318" opacity="0.5">€</text>
+
+  <!-- Soil/ground line -->
+  <ellipse cx="256" cy="388" rx="60" ry="8" fill="#4A3728" opacity="0.5"/>
+
+  <!-- App name -->
+  <text x="256" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="300" letter-spacing="8" fill="#C4A882">bloom</text>
+</svg>
